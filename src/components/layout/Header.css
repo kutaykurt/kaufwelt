@@ -1,0 +1,223 @@
+.header {
+    position: sticky;
+    height: var(--header-height);
+    background-color: hsla(var(--background), 0.8);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    z-index: 10000;
+    top: 0;
+}
+
+.header .container {
+    height: 100%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+}
+
+.logo-accent {
+    color: var(--primary);
+}
+
+.nav-desktop {
+    display: none;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .nav-desktop {
+        display: flex;
+    }
+}
+
+.nav-desktop a {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted-foreground);
+}
+
+.nav-desktop a:hover {
+    color: var(--primary);
+}
+
+.header-actions {
+    gap: var(--space-2);
+}
+
+.icon-btn {
+    padding: var(--space-2);
+    border-radius: var(--radius-full);
+    color: var(--foreground);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.icon-btn:hover {
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+.cart-btn {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.cart-btn:hover {
+    background-color: var(--primary-hover);
+    color: var(--primary-foreground);
+}
+
+.cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: var(--error);
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 700;
+    height: 18px;
+    min-width: 18px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    border: 2px solid var(--background);
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-dropdown {
+    position: absolute;
+    top: calc(100% + 1rem);
+    right: 0;
+    width: 300px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    padding: var(--space-4);
+    z-index: 10001;
+}
+
+.search-dropdown input {
+    width: 100%;
+    margin-bottom: var(--space-2);
+}
+
+.search-results {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.search-results li {
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.search-results li:last-child {
+    border-bottom: none;
+}
+
+.search-results a {
+    font-size: var(--font-size-sm);
+    display: block;
+}
+
+.mobile-menu-btn {
+    display: flex;
+}
+
+@media (min-width: 768px) {
+    .mobile-menu-btn {
+        display: none;
+    }
+}
+
+.mobile-menu {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--header-height));
+    background-color: var(--background);
+    z-index: 9999;
+    padding: var(--space-8);
+}
+
+.mobile-menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.mobile-menu nav a {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+}
+
+.mobile-menu hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: var(--space-4) 0;
+}
+
+/* Category Dropdown */
+.nav-item-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.cat-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 450px;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    padding: var(--space-6);
+    z-index: 10001;
+    margin-top: 0.5rem;
+}
+
+.cat-grid-mini {
+    gap: var(--space-4);
+}
+
+.cat-grid-mini a {
+    color: var(--foreground);
+    text-transform: capitalize;
+    font-size: var(--font-size-sm);
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.cat-grid-mini a:hover {
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+.all-cats-link {
+    grid-column: span 2;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    margin-top: var(--space-2);
+    padding-top: var(--space-4) !important;
+    font-weight: 700;
+    color: var(--primary) !important;
+}

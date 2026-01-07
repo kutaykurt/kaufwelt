@@ -1,0 +1,124 @@
+.profile-header {
+    padding: var(--space-8);
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+}
+
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    background-color: var(--primary);
+    color: white;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+    .profile-grid {
+        grid-template-columns: 280px 1fr;
+    }
+}
+
+.profile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    text-align: left;
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.nav-item:hover {
+    background-color: var(--accent);
+}
+
+.nav-item.active {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.profile-section h3 {
+    margin-bottom: var(--space-6);
+    font-size: var(--font-size-lg);
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.order-item {
+    padding: var(--space-4);
+    background-color: var(--background-alt);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+}
+
+.order-item:hover {
+    transform: translateX(4px);
+}
+
+.order-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--card);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+
+.status-badge {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-top: 4px;
+}
+
+.status-badge.success {
+    color: var(--success);
+}
+
+.status-badge.pending {
+    color: var(--warning);
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.btn-link {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    text-decoration: underline;
+}

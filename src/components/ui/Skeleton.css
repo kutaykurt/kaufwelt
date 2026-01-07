@@ -1,0 +1,35 @@
+.skeleton {
+    background: linear-gradient(90deg,
+            var(--muted) 25%,
+            var(--border) 50%,
+            var(--muted) 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+}
+
+.skeleton-image {
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0 !ve-important;
+}
+
+.skeleton-card {
+    border: 1px solid var(--border);
+    background: var(--card);
+}
+
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+:root[data-theme='dark'] .skeleton {
+    background: linear-gradient(90deg,
+            var(--muted) 25%,
+            hsl(217, 32%, 25%) 50%,
+            var(--muted) 75%);
+    background-size: 200% 100%;
+}
